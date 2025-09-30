@@ -1,0 +1,18 @@
+import 'package:clean_arch_app/features/domain/entities/sub_entities/address_entity.dart';
+
+class UserEntity {
+  final String name;
+  final String email;
+  final String phone;
+  final AddressEntity addressEntity;
+
+  UserEntity({
+    required this.name,
+    required this.email,
+    required this.phone,
+    required this.addressEntity,
+  });
+}
+
+
+
