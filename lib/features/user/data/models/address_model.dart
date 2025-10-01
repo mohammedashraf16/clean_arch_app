@@ -1,6 +1,7 @@
 
 import 'package:clean_arch_app/core/database/api/end_points.dart';
-import 'package:clean_arch_app/features/domain/entities/sub_entities/address_entity.dart';
+import 'package:clean_arch_app/features/user/data/models/geo_model.dart';
+import 'package:clean_arch_app/features/user/domain/entities/sub_entities/address_entity.dart';
 
 class AddressModel extends AddressEntity {
   AddressModel({
@@ -17,7 +18,7 @@ class AddressModel extends AddressEntity {
       suite: json[ApiKey.suite],
       city: json[ApiKey.city],
       zipcode: json[ApiKey.zipcode],
-      geo: json[ApiKey.geo],
+      geo: GeoModel.fromJson(json[ApiKey.geo]),
     );
   }
 

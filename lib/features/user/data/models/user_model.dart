@@ -1,7 +1,7 @@
 import 'package:clean_arch_app/core/database/api/end_points.dart';
-import 'package:clean_arch_app/features/data/models/address_model.dart';
-import 'package:clean_arch_app/features/data/models/company_model.dart';
-import 'package:clean_arch_app/features/domain/entities/user_entity.dart';
+import 'package:clean_arch_app/features/user/data/models/address_model.dart';
+import 'package:clean_arch_app/features/user/data/models/company_model.dart';
+import 'package:clean_arch_app/features/user/domain/entities/user_entity.dart';
 
 class UserModel extends UserEntity {
   final String id;
@@ -22,7 +22,7 @@ class UserModel extends UserEntity {
 
   factory UserModel.fromJson(Map<String, dynamic> json) {
     return UserModel(
-      id: json[ApiKey.id],
+      id: json[ApiKey.id].toString(),
       username: json[ApiKey.username],
       website: json[ApiKey.website],
       name: json[ApiKey.name],

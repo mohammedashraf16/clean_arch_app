@@ -1,6 +1,7 @@
 class EndPoints{
   static const String baserUrl = "https://jsonplaceholder.typicode.com/";
   static const String user = "users/";
+  static const String posts = "posts/";
 }
 class ApiKey {
   static String id = "id";

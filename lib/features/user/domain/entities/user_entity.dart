@@ -1,4 +1,4 @@
-import 'package:clean_arch_app/features/domain/entities/sub_entities/address_entity.dart';
+import 'package:clean_arch_app/features/user/domain/entities/sub_entities/address_entity.dart';
 
 class UserEntity {
   final String name;

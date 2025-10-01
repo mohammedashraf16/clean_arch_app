@@ -1,5 +1,5 @@
 import 'package:clean_arch_app/core/database/api/end_points.dart';
-import 'package:clean_arch_app/features/domain/entities/sub_entities/geo_entity.dart';
+import 'package:clean_arch_app/features/user/domain/entities/sub_entities/geo_entity.dart';
 
 class GeoModel  extends GeoEntity {
   GeoModel({
